@@ -2,6 +2,20 @@
 
 English | [简体中文](CHANGELOG_ZH-CN.md)
 
+## [1.2.0] - 2026-12-22
+
+Build `12222100`.
+
+### Added
+
+- Device support extended to iOS 26.0 – 27.4 beta.
+- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.
+
+### Changed
+
+- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),
+  using an ordinary signed App Group — no private entitlements required.
+
 ## [1.1.1] - 2026-11-14
 
 Build `11140102`.
